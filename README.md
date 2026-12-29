@@ -22,7 +22,7 @@ cd chapter01
 npm install
 ```
 
-mise により Node.js 22 と Claude Code が自動でインストールされます。
+mise により Node.js 26 と Claude Code が自動でインストールされます。
 
 ## リポジトリ構成
 
